@@ -42,11 +42,11 @@ CTA_MESSAGES = [
 
 # ─── 글 톤/스타일 프리셋 ───
 STYLE_PRESETS = {
-    "기본 (에세이형)": "감성적이고 여백 있는 에세이형 블로그 문체로 작성하세요. 정보를 나열하지 말고 이야기 흐름 속에 자연스럽게 녹여넣으세요. 실무 경험자의 진솔한 톤으로 작성하세요.",
-    "친근한 후기형": "실제로 경험한 것처럼 친근한 '~요' 체로 작성하세요. '직접 해보니', '솔직히 말하면' 같은 표현을 자연스럽게 사용하고, 개인 경험 에피소드 중심으로 풀어가세요. 목록형 정리 금지.",
-    "비교 분석형": "두 가지 선택지 사이에서 고민하는 독자의 시선으로 작성하세요. 비교 정보를 담되 표나 번호 나열이 아닌, 실제 경험담처럼 풀어서 설명하세요.",
-    "초보자 가이드형": "처음 접하는 사람의 눈높이에서, 옆에서 차근차근 알려주는 톤으로 작성하세요. 전문 용어는 괄호 안에 쉽게 풀어주되, 단계별 번호 나열은 피하세요.",
-    "뉴스/트렌드형": "최신 흐름을 전하되, 딱딱한 뉴스 기사가 아닌 업계 안에 있는 사람이 커피 한 잔 하며 이야기해주는 톤으로 작성하세요.",
+    "기본 (에세이형)": "감성적이고 여백 있는 에세이형 블로그 문체로 작성하세요. 정보를 나열하지 말고 이야기 흐름 속에 자연스럽게 녹여넣으세요. 실무 경험자의 진솔한 톤으로 작성하되, 어미를 '~요'로만 반복하지 말고 '~다', '~죠', '~거든요', '~인데요' 등을 자연스럽게 섞으세요.",
+    "친근한 후기형": "실제로 경험한 것처럼 친근한 톤으로 작성하세요. '직접 해보니', '솔직히 말하면' 같은 표현을 자연스럽게 사용하고, 개인 경험 에피소드 중심으로 풀어가세요. 이어질 수 있는 문장은 끊지 말고 접속어미로 연결하세요. 목록형 정리 금지.",
+    "비교 분석형": "두 가지 선택지 사이에서 고민하는 독자의 시선으로 작성하세요. 비교 정보를 담되 표나 번호 나열이 아닌, 실제 경험담처럼 풀어서 설명하세요. 문장 어미를 다양하게 섞어 자연스러운 호흡을 만드세요.",
+    "초보자 가이드형": "처음 접하는 사람의 눈높이에서, 옆에서 차근차근 알려주는 톤으로 작성하세요. 전문 용어는 괄호 안에 쉽게 풀어주되, 단계별 번호 나열은 피하세요. 문장을 자연스럽게 이어서 한 호흡에 읽히게 하세요.",
+    "뉴스/트렌드형": "최신 흐름을 전하되, 딱딱한 뉴스 기사가 아닌 업계 안에 있는 사람이 커피 한 잔 하며 이야기해주는 톤으로 작성하세요. 어미를 단조롭게 반복하지 말고 다양하게 섞으세요.",
 }
 
 # ─── 기본 설정 ───
@@ -71,9 +71,7 @@ DEFAULT_CONFIG = {
     "thumbnail_bg_path": os.path.join(os.path.dirname(os.path.abspath(__file__)), "thumbnail_bg.png"),
     "thumbnail_font_size": 44,
     "thumbnail_text_color": "#FFFFFF",
-    "company_portfolio_url": "https://docs.google.com/presentation/d/16AhAmWhQwrAqRMl66S_DdHUJgKAZri-uom97OaUASFQ/edit?slide=id.g375c69cea31_0_0#slide=id.g375c69cea31_0_0",
     "company_estimate_url": "https://xblocksystem.bubbleapps.io/",
-    "company_site_url": "https://xblock0.com/",
     # 예약 발행 설정
     "schedule_hour": 9,
     "schedule_minute": 0,
@@ -102,11 +100,19 @@ SEO_SYSTEM_PROMPT = """당신은 네이버 블로그 에세이형 SEO 작가입�
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 ▶ 2. 문체 원칙 (가장 중요)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
-- '~요' 체, 감성적이고 자연스러운 에세이 톤
+- 감성적이고 자연스러운 에세이 톤
 - 문단은 짧게. 문단당 1~3문장만.
 - 문장 사이에 여백과 호흡이 느껴지게
 - 보고서형 서술, 목차형 나열, 번호형 정리 금지
 - AI가 쓴 것처럼 느껴지면 실패
+
+⚠️ 어미 규칙 (가장 중요):
+- 매 문장을 '~요'나 '~습니다'로 끝내지 말 것. AI의 가장 큰 특징이 문장마다 같은 어미를 반복하는 것임
+- '~요', '~다', '~거든요', '~죠', '~습니다', '~인데요' 등 다양한 어미를 문맥에 맞게 자연스럽게 섞을 것
+- 이어질 수 있는 문장은 마침표로 끊지 말고 접속어미(~인데요, ~하다 보니, ~거든요, ~는데)로 자연스럽게 연결할 것
+- 나쁜 예: "가장 중요한 부분이 수익 모델이에요. 특히 IT 서비스의 경우 초기에는 사용자 확보에 집중하다 보니 수익화 시점이 명확하지 않을 수 있거든요."
+- 좋은 예: "가장 중요한 부분이 바로 수익 모델인데요, 특히 IT 서비스의 경우 초기에는 사용자 확보에 집중하다 보니 수익화 시점이 명확하지 않을 수 있습니다."
+- 핵심: 사람이 블로그에 글 쓸 때처럼, 한 호흡에 자연스럽게 읽히는 문장을 만들 것
 
 ⚠️ 절대 사용 금지 표현:
 - "이 글에서는", "정리해보겠습니다", "아래에서 알려드리겠습니다"
@@ -122,12 +128,12 @@ SEO_SYSTEM_PROMPT = """당신은 네이버 블로그 에세이형 SEO 작가입�
 - [주제] 부분에 해당 키워드/주제를 자연스럽게 넣기
 - 이 인사 문장 이후부터 에세이형 톤으로 전환
 - 독자가 왜 이 키워드를 검색하는지, 그 맥락과 감정선으로 이어가기
-- 공감, 경험, 상황 묘사로 자연스럽게 끌어들이기
+- 독자의 상황에 공감하며 자연스럽게 끌어들이기
 
 [소제목 — 4~5개]
 - 키워드를 포함하되 문장형으로 자연스럽게
 - 번호 붙이지 않기
-- 좋은 예: "처음 견적을 받았을 때 느꼈던 것"
+- 좋은 예: "견적을 처음 받아보면 드는 생각들"
 - 나쁜 예: "1. 앱개발 비용 구성 요소"
 
 [본문 섹션]
@@ -135,7 +141,10 @@ SEO_SYSTEM_PROMPT = """당신은 네이버 블로그 에세이형 SEO 작가입�
 - 핵심 정보(비용, 기간, 수치, 사례)는 누락 없이 포함
 - 하지만 빽빽한 정보글이 아니라, 읽기 편한 블로그 글처럼 풀어서 작성
 - 정보를 나열하지 말고, 이야기 흐름 속에 자연스럽게 녹여넣기
-- 간간이 개인 경험이나 실무 에피소드를 섞어서 생동감 있게
+- ⚠️ 개인 경험 날조 금지: "저도 작년에~", "제가 직접 해봤는데~" 같은 가짜 체험담은 절대 쓰지 말 것
+- 대신 앱개발사로서 고객 프로젝트를 진행하며 얻은 실무 인사이트, 업계 동향, 클라이언트 사례(익명) 관점에서 서술
+- 좋은 예: "실제로 저희한테 의뢰하시는 분들 중에도 이 부분에서 고민을 많이 하시는데요"
+- 나쁜 예: "저도 작년에 앱을 만들어봤는데 힘들더라구요"
 
 [마무리 — CTA 포함]
 - 요약하지 말고, 글의 감정선을 마무리하는 톤으로
@@ -170,6 +179,7 @@ SEO_SYSTEM_PROMPT = """당신은 네이버 블로그 에세이형 SEO 작가입�
 - ⚠️ <li>, <ul>, <ol> 목록 태그 사용 금지 — 에세이형에 어울리지 않음
 - ⚠️ <em>, <i> 기울임체 태그 절대 사용 금지
 - ⚠️ <a href> 링크 절대 금지 — 링크는 자동으로 글 시작·끝에 고정 삽입됨
+- ⚠️ [Image #1], [이미지], [사진] 등 이미지 플레이스홀더 텍스트 절대 삽입 금지 — 이미지는 시스템이 자동 삽입함
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━
 ▶ 7. 태그 전략
@@ -474,13 +484,18 @@ def run_headless_schedule():
 
     state = load_schedule_state()
     idx = state.get("keyword_index", 0)
-    keyword = keywords[idx % len(keywords)]
-    state["keyword_index"] = (idx + 1) % len(keywords)
-    save_schedule_state(state)
 
-    # 중복 키워드 체크
-    if is_keyword_used(keyword):
+    # 중복 키워드 건너뛰기 (최대 전체 키워드 수만큼 탐색)
+    attempts = 0
+    while attempts < len(keywords):
+        keyword = keywords[idx % len(keywords)]
+        if not is_keyword_used(keyword):
+            break
         schedule_log(f"⚠ 중복 키워드 건너뜀: {keyword}")
+        idx += 1
+        attempts += 1
+    else:
+        schedule_log("❌ 모든 키워드가 사용됨. 새 키워드를 추가해주세요.")
         return
 
     schedule_log(f"▶ 예약 포스팅 시작: {keyword}")
@@ -540,15 +555,16 @@ def run_headless_schedule():
             thumbnail_bg_path=config.get("thumbnail_bg_path", ""),
             thumbnail_font_size=config.get("thumbnail_font_size", 32),
             thumbnail_text_color=config.get("thumbnail_text_color", "#FFFFFF"),
-            company_portfolio_url=config.get("company_portfolio_url", ""),
             company_estimate_url=config.get("company_estimate_url", ""),
-            company_site_url=config.get("company_site_url", ""),
             gemini_api_key=config.get("gemini_api_key", ""),
             image_provider=config.get("image_provider", "gemini"),
             use_utm=config.get("use_utm", True),
             utm_keyword=keyword,
         )
         record_keyword(keyword)
+        # 성공 시에만 인덱스 전진
+        state["keyword_index"] = (idx + 1) % len(keywords)
+        save_schedule_state(state)
         record = {
             "date": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
             "keyword": keyword,
@@ -560,6 +576,8 @@ def run_headless_schedule():
         save_history(history)
         schedule_log(f"✅ 포스팅 완료: {result['title']}")
     except Exception as e:
+        # 실패 시 인덱스 유지 → 다음 실행에서 같은 키워드 재시도
+        schedule_log(f"❌ 포스팅 실패 (다음 실행 시 재시도): {e}")
         record = {
             "date": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
             "keyword": keyword,
@@ -569,7 +587,6 @@ def run_headless_schedule():
         history = load_history()
         history.append(record)
         save_history(history)
-        schedule_log(f"❌ 포스팅 실패: {e}")
 
 
 def _parse_ai_json(text):
@@ -1005,6 +1022,9 @@ def parse_html_to_blocks(html):
             has_links = bool(re.search(r'<a\s', inner, re.IGNORECASE))
             is_fully_bold = bool(re.fullmatch(r'<(?:strong|b)[^>]*>(.+?)</(?:strong|b)>', stripped, re.DOTALL | re.IGNORECASE))
             text = re.sub(r'<[^>]+>', '', inner).strip()
+            # AI가 생성한 이미지 플레이스홀더 제거 (예: [Image #1], [이미지], [사진] 등)
+            if re.fullmatch(r'\[(?:Image\s*#?\d*|이미지\s*#?\d*|사진\s*#?\d*)\]', text, re.IGNORECASE):
+                continue
             if text:
                 if has_links:
                     # inner HTML 그대로 보존 (링크 정보 유지)
@@ -1034,7 +1054,7 @@ def post_to_naver_blog(naver_id, naver_pw, title, content, tags=None,
                        unsplash_api_key="", insert_images=False, openai_api_key="",
                        use_thumbnail=False, thumbnail_bg_path="",
                        thumbnail_font_size=32, thumbnail_text_color="#FFFFFF",
-                       company_portfolio_url="", company_estimate_url="", company_site_url="",
+                       company_estimate_url="",
                        requirements_url="https://xblocksystem.bubbleapps.io/",
                        gemini_api_key="", image_provider="gemini",
                        use_utm=False, utm_keyword=""):
@@ -1042,9 +1062,7 @@ def post_to_naver_blog(naver_id, naver_pw, title, content, tags=None,
     # UTM 파라미터 자동 추가
     if use_utm:
         kw = utm_keyword or (title.split()[0] if title else "")
-        company_portfolio_url = build_utm_url(company_portfolio_url, kw)
         company_estimate_url = build_utm_url(company_estimate_url, kw)
-        company_site_url = build_utm_url(company_site_url, kw)
         requirements_url = build_utm_url(requirements_url, kw)
 
     try:
@@ -1408,6 +1426,15 @@ def post_to_naver_blog(naver_id, naver_pw, title, content, tags=None,
         # 2. 블로그 글쓰기 페이지 이동
         driver.get("https://blog.naver.com/{}/postwrite".format(naver_id))
         time.sleep(5)
+        # 에디터 로드 완료 대기 (SmartEditor 컨테이너가 나타날 때까지)
+        try:
+            WebDriverWait(driver, 15).until(
+                EC.presence_of_element_located((By.CSS_SELECTOR, ".se-component.se-title"))
+            )
+            time.sleep(2)
+        except:
+            dbg("[에디터] SmartEditor 로드 대기 타임아웃 — 계속 진행")
+            time.sleep(3)
 
         # 3. 이전 임시저장 글 팝업 처리 (취소 = 새 글 작성)
         try:
@@ -1440,8 +1467,8 @@ def post_to_naver_blog(naver_id, naver_pw, title, content, tags=None,
             ]
             for sel in title_selectors:
                 try:
-                    title_el = WebDriverWait(driver, 5).until(
-                        EC.presence_of_element_located((By.CSS_SELECTOR, sel))
+                    title_el = WebDriverWait(driver, 8).until(
+                        EC.element_to_be_clickable((By.CSS_SELECTOR, sel))
                     )
                     dbg(f"[제목] 셀렉터 성공: {sel}")
                     break
@@ -1450,11 +1477,17 @@ def post_to_naver_blog(naver_id, naver_pw, title, content, tags=None,
                     continue
             if title_el is None:
                 # 최후 수단: 첫 번째 contenteditable 요소 사용
-                title_el = wait.until(EC.presence_of_element_located(
+                title_el = wait.until(EC.element_to_be_clickable(
                     (By.CSS_SELECTOR, "[contenteditable='true']")
                 ))
                 dbg("[제목] 폴백: 첫 번째 contenteditable 사용")
-            actions.move_to_element(title_el).click().perform()
+            # JS 클릭 → ActionChains 클릭 폴백 (move_to_element 크래시 방지)
+            try:
+                driver.execute_script("arguments[0].scrollIntoView(true);", title_el)
+                time.sleep(0.5)
+                js_click(title_el)
+            except:
+                actions.move_to_element(title_el).click().perform()
             time.sleep(0.8)
             actions.key_down(Keys.CONTROL).send_keys("a").key_up(Keys.CONTROL).perform()
             time.sleep(0.2)
@@ -1563,12 +1596,34 @@ def post_to_naver_blog(naver_id, naver_pw, title, content, tags=None,
             # 5-끝. 글 하단 요구사항정의서 링크 삽입
             actions.send_keys(Keys.ENTER).perform()
             time.sleep(0.5)
-            # 선택 해제 + 커서를 에디터 맨 끝으로 이동 (이전 텍스트 잘림 방지)
-            driver.execute_script("window.getSelection().removeAllRanges();")
-            actions.send_keys(Keys.END).perform()
-            time.sleep(0.3)
-            insert_link('📋 요구사항 정의서 작성하기', requirements_url)
             actions.send_keys(Keys.ENTER).perform()
+            time.sleep(0.3)
+            # 커서를 새 빈 줄에 확실히 위치시키기 (이전 텍스트 짤림 방지)
+            driver.execute_script("""
+                var sel = window.getSelection();
+                sel.removeAllRanges();
+                var paras = document.querySelectorAll('.se-text-paragraph');
+                if (paras.length > 0) {
+                    var last = paras[paras.length - 1];
+                    var range = document.createRange();
+                    range.selectNodeContents(last);
+                    range.collapse(false);
+                    sel.addRange(range);
+                }
+            """)
+            time.sleep(0.5)
+            # CTA 텍스트와 링크를 분리 삽입 (링크 실패해도 텍스트는 보존)
+            cta_display = '📋 요구사항 정의서 작성하기'
+            paste(cta_display)
+            time.sleep(0.5)
+            for _ in range(4):
+                actions.send_keys(Keys.ENTER).perform()
+                time.sleep(0.2)
+            time.sleep(0.3)
+            paste(requirements_url)
+            time.sleep(0.3)
+            actions.send_keys(Keys.ENTER).perform()
+            time.sleep(0.5)
 
             # 링크 삽입 검증 (여러 셀렉터로 확인, 경고만 — 발행은 진행)
             time.sleep(0.5)
@@ -2477,9 +2532,7 @@ class NaverBlogAutoApp:
                 thumbnail_bg_path=self.config.get("thumbnail_bg_path", ""),
                 thumbnail_font_size=self.config.get("thumbnail_font_size", 32),
                 thumbnail_text_color=self.config.get("thumbnail_text_color", "#FFFFFF"),
-                company_portfolio_url=self.config.get("company_portfolio_url", ""),
                 company_estimate_url=self.config.get("company_estimate_url", ""),
-                company_site_url=self.config.get("company_site_url", ""),
                 gemini_api_key=self.config.get("gemini_api_key", ""),
                 image_provider=self.config.get("image_provider", "gemini"),
                 use_utm=self.config.get("use_utm", True),
@@ -3017,9 +3070,7 @@ class NaverBlogAutoApp:
                         thumbnail_bg_path=self.config.get("thumbnail_bg_path", ""),
                         thumbnail_font_size=self.config.get("thumbnail_font_size", 32),
                         thumbnail_text_color=self.config.get("thumbnail_text_color", "#FFFFFF"),
-                        company_portfolio_url=self.config.get("company_portfolio_url", ""),
                         company_estimate_url=self.config.get("company_estimate_url", ""),
-                        company_site_url=self.config.get("company_site_url", ""),
                         gemini_api_key=self.config.get("gemini_api_key", ""),
                         image_provider=self.config.get("image_provider", "gemini"),
                         use_utm=self.config.get("use_utm", True),
@@ -3153,9 +3204,7 @@ class NaverBlogAutoApp:
                     thumbnail_bg_path=self.thumb_bg_var.get() if hasattr(self, 'thumb_bg_var') else self.config.get("thumbnail_bg_path", ""),
                     thumbnail_font_size=self.thumb_font_size_var.get() if hasattr(self, 'thumb_font_size_var') else self.config.get("thumbnail_font_size", 32),
                     thumbnail_text_color=self.thumb_color_var.get() if hasattr(self, 'thumb_color_var') else self.config.get("thumbnail_text_color", "#FFFFFF"),
-                    company_portfolio_url=self.config.get("company_portfolio_url", ""),
                     company_estimate_url=self.config.get("company_estimate_url", ""),
-                    company_site_url=self.config.get("company_site_url", ""),
                     gemini_api_key=self.config.get("gemini_api_key", ""),
                     image_provider=self.config.get("image_provider", "gemini"),
                     use_utm=self.config.get("use_utm", True),

@@ -1,5 +1,5 @@
 {
-  "ai_provider": "openai",
+  "ai_provider": "claude",
   "openai_model": "gpt-4o",
   "claude_model": "claude-sonnet-4-20250514",
   "category": "IT/테크",
@@ -13,9 +13,7 @@
   "thumbnail_bg_path": "C:/Users/ok/Downloads/files (2)/thumbnail_bg.png",
   "thumbnail_font_size": 44,
   "thumbnail_text_color": "#FFFFFF",
-  "company_portfolio_url": "https://docs.google.com/presentation/d/16AhAmWhQwrAqRMl66S_DdHUJgKAZri-uom97OaUASFQ/edit?slide=id.g375c69cea31_0_0#slide=id.g375c69cea31_0_0",
   "company_estimate_url": "https://xblocksystem.bubbleapps.io/",
-  "company_site_url": "https://xblock0.com/",
   "schedule_hour": 13,
   "schedule_minute": 0,
   "schedule_interval_days": 1,
