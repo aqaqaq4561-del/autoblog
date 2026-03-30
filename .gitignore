@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+temp_images/
+debug_*.png
+debug_*.html
+naver_cookies.json
+link_debug.log
+schedule_log.txt
+schedule_state.json
+history.json
+used_keywords.json
