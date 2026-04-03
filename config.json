@@ -10,7 +10,7 @@
   "image_provider": "gemini",
   "insert_images": true,
   "use_thumbnail": true,
-  "thumbnail_bg_path": "C:/Users/ok/Downloads/files (2)/thumbnail_bg.png",
+  "thumbnail_bg_path": "thumbnail_bg.png",
   "thumbnail_font_size": 44,
   "thumbnail_text_color": "#FFFFFF",
   "company_estimate_url": "https://xblocksystem.bubbleapps.io/",
